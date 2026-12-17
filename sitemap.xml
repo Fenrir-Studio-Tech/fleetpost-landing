@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fleetpost.app/</loc></url>
+  <url><loc>https://fleetpost.app/kits/</loc></url>
+  <url><loc>https://fleetpost.app/kits/content-team/</loc></url>
+  <url><loc>https://fleetpost.app/fr/kits/</loc></url>
+  <url><loc>https://fleetpost.app/fr/kits/content-team/</loc></url>
   <url><loc>https://fleetpost.app/privacy/</loc></url>
   <url><loc>https://fleetpost.app/terms/</loc></url>
 </urlset>
